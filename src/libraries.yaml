@@ -110,6 +110,15 @@ C:
   site: https://github.com/tlsa/libcyaml
   active: true
   license: ISC
+- name: Oyl
+  desc: Fast YAML 1.2 parser and emitter in C11, with YAML 1.1 dialects
+  site: https://github.com/openbohemians/oyl
+  yts: true
+  v12: true
+  active: true
+  pure: true
+  merge: true
+  license: MIT
 
 C++:
 - name: rapidyaml
@@ -181,6 +190,13 @@ Crystal:
   site: https://crystal-lang.org/api/latest/YAML.html
   active: true
   license: Apache-2.0
+- name: oyl.cr
+  desc: Crystal bindings to Oyl, a fast YAML 1.2 parser and emitter in C
+  site: https://github.com/openbohemians/oyl.cr
+  v12: true
+  active: true
+  merge: true
+  license: MIT
 - ! yamlstar('https://github.com/yaml/yamlstar/tree/main/crystal')
 - ! yamlscript('https://github.com/yaml/yamlscript-crystal')
 
@@ -282,6 +298,13 @@ Go:
   v12: true
   active: true
   pure: true
+  merge: true
+  license: MIT
+- name: oyl.go
+  desc: Go bindings to Oyl, a fast YAML parser in C, with go-yaml's API
+  site: https://github.com/openbohemians/oyl.go
+  v12: true
+  active: true
   merge: true
   license: MIT
 - ! yamlstar('https://github.com/yaml/yamlstar-go')
@@ -667,6 +690,13 @@ Rust:
   active: true
   pure: true
   license: Apache-2.0
+- name: oyl
+  desc: Rust bindings to Oyl, a fast YAML 1.2 parser and emitter in C
+  site: https://github.com/openbohemians/oyl.rs
+  v12: true
+  active: true
+  merge: true
+  license: MIT
 - ! yamlstar('https://crates.io/crates/yamlstar')
 - ! yamlscript('https://crates.io/crates/yamlscript')
 
