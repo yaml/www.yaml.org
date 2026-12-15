@@ -146,6 +146,15 @@ C#/.NET:
   v12: true
   pure: true
   license: Unlicense
+- name: OneYaml
+  desc: YAML 1.2 System.Text.Json-style serializer and lossless, comment-preserving editing
+  site: https://recursiveai.org/oneyaml/csharp/
+  yts: true
+  v12: true
+  active: true
+  pure: true
+  comments: true
+  license: MIT/Apache-2.0
 - ! yamlstar('https://www.nuget.org/packages/YAMLStar')
 - ! yamlscript('https://www.nuget.org/packages/YAMLScript')
 
@@ -284,6 +293,15 @@ Go:
   pure: true
   merge: true
   license: MIT
+- name: oneyaml-go
+  desc: YAML 1.2 encoding/json-style API and lossless, comment-preserving editing in pure Go
+  site: https://recursiveai.org/oneyaml/go/
+  yts: true
+  v12: true
+  active: true
+  pure: true
+  comments: true
+  license: MIT/Apache-2.0
 - ! yamlstar('https://github.com/yaml/yamlstar-go')
 - ! yamlscript('https://github.com/yaml/yamlscript-go')
 
@@ -667,6 +685,15 @@ Rust:
   active: true
   pure: true
   license: Apache-2.0
+- name: oneyaml
+  desc: YAML 1.2 serde support and lossless, comment-preserving editing from one parser
+  site: https://recursiveai.org/oneyaml/rust/
+  yts: true
+  v12: true
+  active: true
+  pure: true
+  comments: true
+  license: MIT/Apache-2.0
 - ! yamlstar('https://crates.io/crates/yamlstar')
 - ! yamlscript('https://crates.io/crates/yamlscript')
 
