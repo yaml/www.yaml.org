@@ -47,6 +47,11 @@ Linters & Validators:
   site: https://yaml.aevumere.com/yaml-preflight?source=yaml-org
   icon: material-code-tags-check
   type: web
+- name: FlashJSON YAML Validator
+  desc: Browser-local YAML validator with line-numbered errors
+  site: https://flashjson.dev/yaml-validator
+  icon: material-code-tags-check
+  type: web
 
 Schema & Validation:
 - name: YAMLSchema
