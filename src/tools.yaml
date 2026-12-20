@@ -25,6 +25,11 @@ Utilities:
   site: https://yamline.com/
   icon: material-tools
   type: web
+- name: YAMLer
+  desc: YAML editor and validator that previews fixes for duplicate keys
+  site: https://www.yamler.com/
+  icon: material-code-tags-check
+  type: web
 
 Linters & Validators:
 - name: yamllint
