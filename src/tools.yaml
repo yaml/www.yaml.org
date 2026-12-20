@@ -25,6 +25,11 @@ Utilities:
   site: https://yamline.com/
   icon: material-tools
   type: web
+- name: YAMLer
+  desc: Compare YAML by path and review duplicate-key fixes in the browser
+  site: https://www.yamler.com/
+  icon: material-code-tags-check
+  type: web
 
 Linters & Validators:
 - name: yamllint
