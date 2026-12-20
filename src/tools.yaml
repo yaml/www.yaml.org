@@ -26,7 +26,7 @@ Utilities:
   icon: material-tools
   type: web
 - name: YAMLer
-  desc: Compare YAML by path and review duplicate-key fixes in the browser
+  desc: YAML editor and validator that previews fixes for duplicate keys
   site: https://www.yamler.com/
   icon: material-code-tags-check
   type: web
