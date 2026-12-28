@@ -790,5 +790,9 @@ Zig:
   active: true
   pure: true
   license: Apache-2.0
+- name: serde.zig
+  desc: Typed YAML encoding and decoding with YAML 1.2 boolean rules by default
+  site: https://github.com/OrlovEvgeny/serde.zig
+  license: MIT
 - ! yamlstar('https://github.com/yaml/yamlstar/tree/main/zig')
 - ! yamlscript('https://github.com/yaml/yamlscript-zig')
